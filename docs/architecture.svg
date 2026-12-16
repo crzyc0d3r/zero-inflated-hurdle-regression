@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="577" height="518" viewBox="0 0 577 518" role="img" aria-labelledby="title description">
+  <title id="title">Hurdle regression for zero-inflated data workflow from Zero-inflated data to Metrics + fit_comparison.png</title>
+  <desc id="description">Zero-inflated data → Gate: classifier y != 0 ?. Zero-inflated data → Amount: regressor fit on non-zero rows only. Gate: classifier y != 0 ? → predict 0 (0). Gate: classifier y != 0 ? → regressor prediction (1). Amount: regressor fit on non-zero rows only → regressor prediction. predict 0 → Metrics + fit_comparison.png. regressor prediction → Metrics + fit_comparison.png.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
+    <g id="i-split" class="glyph"><path d="M5 24h9q9 0 11-8t11-7h7l-6-6m6 6-6 6M14 24q9 0 11 8t11 7h7l-6-6m6 6-6 6"/></g>
+    <g id="i-target" class="glyph"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="4" fill="currentColor"/></g>
+    <g id="i-tune" class="glyph"><path d="M5 10h21m10 0h7M5 24h7m10 0h21M5 38h19m10 0h9"/><circle cx="31" cy="10" r="5"/><circle cx="17" cy="24" r="5"/><circle cx="29" cy="38" r="5"/></g>
+  </defs>
+  <rect x="1" y="1" width="575" height="516" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M198.61,68.21 C184.99,79.85 169.43,93.13 154.78,105.64" class="edge-bg"/><path d="M198.61,68.21 C184.99,79.85 169.43,93.13 154.78,105.64" class="edge"/><polygon class="arrow" points="157.48,108.08 147.31,112.03 152.8,102.6"/></g>
+    <g class="gray"><path d="M276.96,68.21 C290.78,79.85 306.57,93.13 321.43,105.64" class="edge-bg"/><path d="M276.96,68.21 C290.78,79.85 306.57,93.13 321.43,105.64" class="edge"/><polygon class="arrow" points="323.48,102.66 329.04,112.05 318.84,108.17"/></g>
+    <g class="gray"><path d="M100.5,191.28 C100.5,212.16 100.5,238.41 100.5,260.73" class="edge-bg"/><path d="M100.5,191.28 C100.5,212.16 100.5,238.41 100.5,260.73" class="edge"/><polygon class="arrow" points="104.11,260.5 100.5,270.8 96.9,260.5"/></g>
+    <g class="gray"><path d="M156.47,191.47 C190.52,214.27 234.04,243.41 269.04,266.85" class="edge-bg"/><path d="M156.47,191.47 C190.52,214.27 234.04,243.41 269.04,266.85" class="edge"/><polygon class="arrow" points="270.73,263.64 277.29,272.37 266.72,269.63"/></g>
+    <g class="gray"><path d="M365.37,191.28 C359.07,212.36 351.14,238.91 344.43,261.37" class="edge-bg"/><path d="M365.37,191.28 C359.07,212.36 351.14,238.91 344.43,261.37" class="edge"/><polygon class="arrow" points="347.97,262.12 341.56,270.96 341.06,260.06"/></g>
+    <g class="gray"><path d="M132.86,343.21 C143.87,354.51 156.39,367.36 168.27,379.55" class="edge-bg"/><path d="M132.86,343.21 C143.87,354.51 156.39,367.36 168.27,379.55" class="edge"/><polygon class="arrow" points="170.69,376.87 175.3,386.76 165.53,381.9"/></g>
+    <g class="gray"><path d="M297.57,343.21 C286.37,354.51 273.63,367.36 261.55,379.55" class="edge-bg"/><path d="M297.57,343.21 C286.37,354.51 273.63,367.36 261.55,379.55" class="edge"/><polygon class="arrow" points="264.18,382.01 254.37,386.79 259.06,376.93"/></g>
+    <g class="ink"><rect class="node" x="120.5" y="0" width="234" height="68" rx="14"/><circle class="well" cx="151.5" cy="34" r="20"/><use xlink:href="#i-grid" transform="translate(138.3,20.8) scale(.55)"/><text x="258.5" y="40" class="main">Zero-inflated data</text></g>
+    <g class="amber"><rect class="node" x="0" y="115" width="201" height="76" rx="14"/><circle class="well" cx="31" cy="153" r="20"/><use xlink:href="#i-split" transform="translate(17.8,139.8) scale(.55)"/><text x="121.5" y="147.5" class="main">Gate: classifier</text><text x="121.5" y="170.5" class="sub">y != 0 ?</text></g>
+    <g class="violet"><rect class="node" x="228.5" y="115" width="296" height="76" rx="14"/><circle class="well" cx="259.5" cy="153" r="20"/><use xlink:href="#i-tune" transform="translate(246.3,139.8) scale(.55)"/><text x="397.5" y="147.5" class="main">Amount: regressor</text><text x="397.5" y="170.5" class="sub">fit on non-zero rows only</text></g>
+    <g class="violet"><rect class="node" x="23.5" y="275" width="154" height="68" rx="14"/><circle class="well" cx="54.5" cy="309" r="20"/><use xlink:href="#i-chip" transform="translate(41.3,295.8) scale(.55)"/><text x="121.5" y="315" class="main">predict 0</text></g>
+    <g class="violet"><rect class="node" x="204.5" y="275" width="252" height="68" rx="14"/><circle class="well" cx="235.5" cy="309" r="20"/><use xlink:href="#i-target" transform="translate(222.3,295.8) scale(.55)"/><text x="351.5" y="315" class="main">regressor prediction</text></g>
+    <g class="ink"><rect class="node" x="92.5" y="390" width="244" height="76" rx="14"/><circle class="well" cx="123.5" cy="428" r="20"/><use xlink:href="#i-scale" transform="translate(110.3,414.8) scale(.55)"/><text x="235.5" y="422.5" class="main">Metrics +</text><text x="235.5" y="445.5" class="main">fit_comparison.png</text></g>
+    <g class="gray"><rect class="pill" x="104.5" y="218" width="32" height="30" rx="10"/><text x="120.5" y="238.6" class="badge">0</text></g>
+    <g class="gray"><rect class="pill" x="246.87" y="218" width="29" height="30" rx="10"/><text x="261.37" y="238.6" class="badge">1</text></g>
+  </g>
+</svg>
