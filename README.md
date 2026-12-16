@@ -1,4 +1,4 @@
-# zero-inflated-hurdle-regression
+# Hurdle regression for zero-inflated data
 
 A minimal, scikit-learn-compatible **hurdle model** for regression targets
 that are inflated with zeros — plus a head-to-head against plain linear
@@ -18,10 +18,13 @@ The hurdle fix decomposes the problem:
    (`y != 0` as a binary label).
 2. **Amount (regressor):** fit **only the non-zero rows**.
 
-At prediction time, gate says 0 → output exactly 0; gate says 1 → output the
-regressor's value. A `predict_expected` variant returns the probability-
-weighted expectation `P(y≠0|x)·E[y|y≠0,x]`, useful when you want a smooth
-expected value rather than hard zeros.
+A negative gate prediction returns zero. A positive prediction returns the
+regressor's estimate. For a smooth prediction, `predict_expected` multiplies
+the two models' estimates to approximate the conditional mean.
+
+```math
+\mathbb{E}[Y\mid X=x] = P(Y\ne 0\mid X=x)\,\mathbb{E}[Y\mid Y\ne 0,X=x]
+```
 
 ## Code map
 
@@ -33,16 +36,7 @@ expected value rather than hard zeros.
 
 ## How the pieces fit
 
-```mermaid
-flowchart LR
-    D[Zero-inflated data] --> G[Gate: classifier\ny != 0 ?]
-    D --> R[Amount: regressor\nfit on non-zero rows only]
-    G -- "0" --> Z[predict 0]
-    G -- "1" --> R2[regressor prediction]
-    R --> R2
-    Z --> M[Metrics + fit_comparison.png]
-    R2 --> M
-```
+![Hurdle regression for zero-inflated data workflow from Zero-inflated data to Metrics + fit_comparison.png](docs/architecture.svg)
 
 ## Run it
 
